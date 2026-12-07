@@ -1,0 +1,22 @@
+{"effective": "2026-08-05", "source": "synthetic table shaped like an agency eligibility grid", "rows": [
+  {"occupancy": "principal", "purpose": "purchase", "units_min": 1, "units_max": 1, "amortization": "fixed", "max_pct": 97},
+  {"occupancy": "principal", "purpose": "purchase", "units_min": 1, "units_max": 1, "amortization": "arm", "max_pct": 90},
+  {"occupancy": "principal", "purpose": "lcor", "units_min": 1, "units_max": 1, "amortization": "fixed", "max_pct": 97},
+  {"occupancy": "principal", "purpose": "lcor", "units_min": 1, "units_max": 1, "amortization": "arm", "max_pct": 90},
+  {"occupancy": "principal", "purpose": "cashout", "units_min": 1, "units_max": 1, "amortization": "any", "max_pct": 80},
+  {"occupancy": "principal", "purpose": "purchase", "units_min": 2, "units_max": 2, "amortization": "any", "max_pct": 85},
+  {"occupancy": "principal", "purpose": "lcor", "units_min": 2, "units_max": 2, "amortization": "any", "max_pct": 85},
+  {"occupancy": "principal", "purpose": "cashout", "units_min": 2, "units_max": 2, "amortization": "any", "max_pct": 75},
+  {"occupancy": "principal", "purpose": "purchase", "units_min": 3, "units_max": 4, "amortization": "any", "max_pct": 75},
+  {"occupancy": "principal", "purpose": "lcor", "units_min": 3, "units_max": 4, "amortization": "any", "max_pct": 75},
+  {"occupancy": "principal", "purpose": "cashout", "units_min": 3, "units_max": 4, "amortization": "any", "max_pct": 70},
+  {"occupancy": "second", "purpose": "purchase", "units_min": 1, "units_max": 1, "amortization": "any", "max_pct": 90},
+  {"occupancy": "second", "purpose": "lcor", "units_min": 1, "units_max": 1, "amortization": "any", "max_pct": 90},
+  {"occupancy": "second", "purpose": "cashout", "units_min": 1, "units_max": 1, "amortization": "any", "max_pct": 75},
+  {"occupancy": "investment", "purpose": "purchase", "units_min": 1, "units_max": 1, "amortization": "any", "max_pct": 85},
+  {"occupancy": "investment", "purpose": "lcor", "units_min": 1, "units_max": 1, "amortization": "any", "max_pct": 75},
+  {"occupancy": "investment", "purpose": "cashout", "units_min": 1, "units_max": 1, "amortization": "any", "max_pct": 75},
+  {"occupancy": "investment", "purpose": "purchase", "units_min": 2, "units_max": 4, "amortization": "any", "max_pct": 75},
+  {"occupancy": "investment", "purpose": "lcor", "units_min": 2, "units_max": 4, "amortization": "any", "max_pct": 70},
+  {"occupancy": "investment", "purpose": "cashout", "units_min": 2, "units_max": 4, "amortization": "any", "max_pct": 70}
+]}
